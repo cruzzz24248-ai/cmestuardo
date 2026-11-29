@@ -499,7 +499,7 @@ header::after{content:"";position:absolute;inset:0;background:rgba(27,23,20,.88)
 header.solid::after{opacity:1}
 header.solid{background:transparent;box-shadow:0 1px 0 rgba(255,255,255,.08)}
 .nav{height:var(--hh);transition:height .3s}
-.logo img{transition:height .3s}
+
 /* degradé suave para que se lea sobre la foto */
 header::before{content:"";position:absolute;inset:0 0 -34px;background:linear-gradient(rgba(20,14,10,.5),rgba(20,14,10,0));pointer-events:none;z-index:-1;transition:opacity .35s}
 header.solid::before,header.open::before,.int header::before{opacity:0}
@@ -534,7 +534,6 @@ header.open .burger span:last-child{transform:translateY(-4px) rotate(-45deg)}
  body.menu-open{overflow:hidden}
  header.open{background:rgba(27,23,20,.98)}
 }
-@media(max-width:700px){header.solid .logo img{height:34px}}
 
 /* ===== CATÁLOGO EN COMPU: todos los modelos con el mismo peso ===== */
 @media(min-width:981px){
