@@ -1,0 +1,6 @@
+/* Catálogo de modelos + tabla comparativa. Datos en contenido.js */
+(function(){
+var D=(window.EST_CONTENIDO||{}).modelos||[],g=document.getElementById('modelos-grid'),t=document.getElementById('modelos-tabla');if(!g)return;
+g.innerHTML=D.map(function(m){return m.href?'<a class="card" href="'+m.href+'"><div class="scene"><img src="'+m.img+'" alt="Vivienda modular '+m.nombre+'" loading="lazy"></div><div class="body"><h3>'+m.nombre+' <span class="pill">'+m.m2+' m²</span></h3><p>'+m.desc+'</p><span class="link">Descubrir '+m.nombre+' →</span></div></a>':'<article class="res"><div class="ph"><i>⌂</i></div><div class="t"><h3>'+m.nombre+'</h3><small>Próximamente</small></div></article>';}).join('');
+if(t){var L=D.filter(function(m){return m.href;}),f=['Superficie','Ambientes','Estructura','Plazo de entrega'];t.innerHTML='<table class="tbl"><thead><tr><th></th>'+L.map(function(m){return '<th>'+m.nombre+'</th>';}).join('')+'</tr></thead><tbody>'+f.map(function(k,i){return '<tr><td><b>'+k+'</b></td>'+L.map(function(m){return '<td>'+(i===0&&m.m2?m.m2+' m²':'<span class="pen">Por completar</span>')+'</td>';}).join('')+'</tr>';}).join('')+'</tbody></table><p class="note">Sumaremos más modelos pronto.</p>';estLabel(t);}
+})();
